@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Memória RAM DDR5, DDR4 …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "cTZhFtRHbk6dpelHYYwWjg",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/cTZhFtRHbk6dpelHYYwWjg",
+  "ParentRef": "L3p605r2DECxYRkjE9HVtA/RuRtCcWPrkGnIh_f16cQzw",
+  "Created": "2026-01-30T18:58:35.5298727Z",
+  "Updated": "2026-01-30T18:58:35.5298727Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

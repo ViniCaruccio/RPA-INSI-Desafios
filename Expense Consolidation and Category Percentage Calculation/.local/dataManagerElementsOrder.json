@@ -1,0 +1,46 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dtCash&Sequence_15",
+        "listMonths&Sequence_15",
+        "intMonthlyTotal&Sequence_15",
+        "dtResults&Sequence_15",
+        "dtAllPayments&Sequence_15",
+        "dtCard&Sequence_15",
+        "dtMonthlyPayments&Sequence_15",
+        "intIndex&Sequence_15"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "2.03_Expense_Consolidation_and_Category_Percentage_Calculation.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "dtCash&Sequence_15",
+        "listMonths&Sequence_15",
+        "intMonthlyTotal&Sequence_15",
+        "dtResults&Sequence_15",
+        "dtAllPayments&Sequence_15",
+        "dtCard&Sequence_15",
+        "dtMonthlyPayments&Sequence_15",
+        "intIndex&Sequence_15"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

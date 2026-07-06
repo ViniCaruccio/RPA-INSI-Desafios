@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hGTyEtNjfEihWOMqx2fzBQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com/search" CVScreenId="a9a42dbe-65c8-4f08-862a-f776b483fc19" CvTextArea="296, 155, 43, 10" CvTextArgument="COMPRAS" CvType="Text" DesignTimeRectangle="291, 149, 54, 24" DesignTimeScaleFactor="0.800000011920929" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='b-scopeListItem-shop' tag='A' type='' class='' aaname='Compras' check:innerText='COMPRAS' /&gt;" Guid="2093c0f7-0e0a-45ff-b6a8-124424cdc6cb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='banana - Pesquisar' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e3bcc831c604808d7ae426ffbb692552.png" xmlns="">0ym5p5h407kG0q38Id2CEyg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

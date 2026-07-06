@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Pesquise com Google ou …",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "aoQEgk1ETkyZUJWUe04dug",
+  "Reference": "_-ck3D6cC0Cre5OJcf37Cg/aoQEgk1ETkyZUJWUe04dug",
+  "ParentRef": "_-ck3D6cC0Cre5OJcf37Cg/cC7CbvgrdEmxf7-OGppxzg",
+  "Created": "2026-02-13T18:07:58.3504151Z",
+  "Updated": "2026-02-13T18:07:58.3504151Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

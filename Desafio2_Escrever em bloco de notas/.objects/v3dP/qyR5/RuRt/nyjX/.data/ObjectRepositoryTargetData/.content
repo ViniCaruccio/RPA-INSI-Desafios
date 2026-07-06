@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8Uf3J3KlsUC0J3dyya6V5g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="newtab" DesignTimeRectangle="102, 48, 24, 28" DesignTimeScaleFactor="1" ElementType="Icon" FullSelectorArgument="&lt;ctrl name='Nova guia — Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Barra de aplicativos' role='tool bar' /&gt;&lt;ctrl name='Ícone de pesquisa' role='graphic' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Nova guia — Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Barra de aplicativos' role='tool bar' /&gt;&lt;ctrl name='Ícone de pesquisa' role='graphic' automationid='' /&gt;" Guid="190b3e92-c0ea-4b4c-a39b-42d71a3c5600" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Nova guia e mais 8 páginas - Trabalho — Microsoft​ Edge' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="75f33866d85e657b73df2ff9785a1aff.png" xmlns="">0a9lHaYXMP0Sj1NXtxsL-Zg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

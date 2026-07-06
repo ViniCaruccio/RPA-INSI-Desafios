@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jXy32sAW5EK2nJaejq_r9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com/shop" CVScreenId="9c78e7de-7b2e-4908-8565-a8a7a43b9628" CvTextArea="234, 544, 160, 10" CvTextArgument="Memoria Ram Kingston Fury 32G..." CvType="Text" DesignTimeRectangle="235, 543, 159, 13" DesignTimeScaleFactor="0.800000011920929" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='br-paidOffersGrid' tag='SPAN' type='' class='' aaname='Memoria Ram Kingston Fury 32G…' /&gt;" Guid="bb7e805b-9669-4500-88ba-97181c39b151" ScopeSelectorArgument="&lt;html app='msedge.exe' title=' * - Pesquisar Compras' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="63cc231b864bb65d0e50974f9bb28525.png" xmlns="">0t8RjjhM-yEmyq0hmrp8VZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Highlight</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="n2okOZcauUOFTaMSJXXaAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com/search" CVScreenId="16e6a7d2-7e39-4c1d-be0d-239ce8dfb8f7" CvTextArea="139, 344, 405, 15" CvTextArgument="Memória RAM DDR5, DDR4 para PC e notebook - KaBuM!" CvType="Text" DesignTimeRectangle="140, 343, 404, 19" DesignTimeScaleFactor="0.800000011920929" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Memória RAM DDR5, DDR4 para PC e notebook - KaBuM!' parentid='b_results' tag='A' type='' class='' check:innerText='Memória RAM DDR5, DDR4 para PC e notebook - KaBuM!' /&gt;" Guid="2c789e89-5d4c-41db-ac4d-9392cf18e5e2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='memoria ram - Pesquisar' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c15a47a07e9b9570e588314801bbf782.png" xmlns="">0u3GxSDPilk6SZ1jpSwHQVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Highlight</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

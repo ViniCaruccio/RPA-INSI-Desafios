@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Sem título - Bloco de notas",
+  "Type": "Screen",
+  "Id": "zeP9qqozfUqvyDldGnG3Tg",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/zeP9qqozfUqvyDldGnG3Tg",
+  "ParentRef": "L3p605r2DECxYRkjE9HVtA/db66DV3ItkWFSbBW3YtZnA",
+  "Created": "2026-01-30T18:55:18.8222604Z",
+  "Updated": "2026-01-30T18:55:18.8222604Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strCity&Sequence_3",
+        "strName&Sequence_1",
+        "strPhone&Sequence_1",
+        "strBirth&Sequence_1",
+        "strEmail&Sequence_1",
+        "intIndex&Sequence_1",
+        "dtFakeData&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "2.06_Get_and_Sort_Data.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "strPhone&Sequence_1",
+        "strBirth&Sequence_1",
+        "strEmail&Sequence_1",
+        "strCity&Sequence_1",
+        "intIndex&Sequence_1",
+        "strName&Sequence_1",
+        "dtFakeData&Sequence_1"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

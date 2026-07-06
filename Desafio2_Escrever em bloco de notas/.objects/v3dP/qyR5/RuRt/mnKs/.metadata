@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Label 'Compras'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "mnKslNywYEuhDp-_ey66dg",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/mnKslNywYEuhDp-_ey66dg",
+  "ParentRef": "L3p605r2DECxYRkjE9HVtA/RuRtCcWPrkGnIh_f16cQzw",
+  "Created": "2026-01-30T18:36:36.4499412Z",
+  "Updated": "2026-01-30T18:36:36.4499412Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "explorer.exe",
+  "Type": "Screen",
+  "Id": "F0GuJF3YWUyHky02_xRqbw",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/F0GuJF3YWUyHky02_xRqbw",
+  "ParentRef": "L3p605r2DECxYRkjE9HVtA/UHZMfFugj0mG6e2LdJ1aDw",
+  "Created": "2026-01-30T18:26:26.2485339Z",
+  "Updated": "2026-01-30T18:26:26.2485339Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

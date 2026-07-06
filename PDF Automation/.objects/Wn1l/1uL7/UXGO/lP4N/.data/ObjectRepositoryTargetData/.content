@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6Y1Z9-pE8kuqSWDZobWJrA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="9d561fea-e18c-4428-955e-e8dd62a5a3d8" CvTextArea="456, 382, 123, 14" CvTextArgument="IDES AG Frankfurt" CvType="Text" DesignTimeRectangle="456, 382, 123, 14" DesignTimeScaleFactor="1" ElementType="Text" Guid="1430e505-3995-4884-85d0-e98dbfec5769" ScopeSelectorArgument="&lt;wnd app='acrobat.exe' cls='AcrobatSDIWindow' title='3.2 Perfect Match.pdf - Adobe Acrobat Reader (64-bit)' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2a4ba7ecadd3b2c3adf9410b3a62917e.png" xmlns="">0WdmnaLbxL0O8Rz9mk70xLQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "graphic Ícone de pesqui…",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "nyjXcZ7b_UiDaLTOCI-OCQ",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/nyjXcZ7b_UiDaLTOCI-OCQ",
+  "ParentRef": "L3p605r2DECxYRkjE9HVtA/RuRtCcWPrkGnIh_f16cQzw",
+  "Created": "2026-01-30T18:33:09.7870596Z",
+  "Updated": "2026-01-30T18:33:09.7870596Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

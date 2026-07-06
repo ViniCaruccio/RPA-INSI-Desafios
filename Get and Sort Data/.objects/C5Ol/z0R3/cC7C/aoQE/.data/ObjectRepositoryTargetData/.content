@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J-xee2vCRkuZSKuobAABFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="7d71a610-8bfa-4f6f-af20-127be04602ae" CvElementArea="240, 56, 901, 32" CvType="InputBox" DesignTimeRectangle="240, 56, 901, 32" DesignTimeScaleFactor="1" ElementType="InputBox" Guid="41e5244c-5fd6-4910-a72c-f941a37f0e07" ScopeSelectorArgument="&lt;wnd app='firefox.exe' cls='MozillaWindowClass' title='Mozilla Firefox' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7d71a610-8bfa-4f6f-af20-127be04602ae" CvTextArea="292, 66, 274, 16" CvTextArgument="Pesquise com Google ou digite um endereço" CvType="Text" DesignTimeRectangle="292, 66, 274, 16" ElementType="Text" Guid="dd3b9f0c-5b96-410c-aa43-2ed7b368b81c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3dff242b167b115281e81ee92dc2ca44.png" xmlns="">0a0H5Zdt7iEm_bWyttr9XbQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

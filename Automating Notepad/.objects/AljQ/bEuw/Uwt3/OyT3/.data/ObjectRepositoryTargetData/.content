@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Df6EeVYafEWgpN1xYm_8eg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="d1151ccb-0165-4b1f-ab69-a2470194f4b2" CvElementArea="503, 270, 198, 34" CvType="InputBox" DesignTimeRectangle="503, 270, 198, 34" DesignTimeScaleFactor="1" ElementType="InputBox" Guid="85eb697d-27bc-4d75-ba83-a30691ce934d" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title=' Sem título - Bloco de notas' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d1151ccb-0165-4b1f-ab69-a2470194f4b2" CvTextArea="513, 281, 13, 13" CvTextArgument="11" CvType="Text" DesignTimeRectangle="513, 281, 13, 13" ElementType="Text" Guid="29eae733-c1b0-4de7-bbdf-0cdcbebfb406" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f461120f03577766171d3d15bdd1977f.png" xmlns="">07byco7ZIBkSQ6q4eOsywPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

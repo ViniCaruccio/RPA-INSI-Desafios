@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Consolas",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "WskRkWOQz06zoAkK1yEppA",
+  "Reference": "hObw9Jt5bEOUe5yl2uFN5Q/WskRkWOQz06zoAkK1yEppA",
+  "ParentRef": "hObw9Jt5bEOUe5yl2uFN5Q/Uwt3t1mH3U-r6fCdUjTfBg",
+  "Created": "2026-02-18T13:34:48.2566185Z",
+  "Updated": "2026-02-18T13:34:48.2566185Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

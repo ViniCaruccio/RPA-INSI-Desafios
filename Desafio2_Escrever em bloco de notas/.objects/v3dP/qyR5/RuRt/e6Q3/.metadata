@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Memoria Ram Kingston Fu…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "e6Q3jLKOfESUKC-6I-eaow",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/e6Q3jLKOfESUKC-6I-eaow",
+  "ParentRef": "L3p605r2DECxYRkjE9HVtA/RuRtCcWPrkGnIh_f16cQzw",
+  "Created": "2026-01-30T18:54:39.0137367Z",
+  "Updated": "2026-01-30T18:54:39.0137367Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

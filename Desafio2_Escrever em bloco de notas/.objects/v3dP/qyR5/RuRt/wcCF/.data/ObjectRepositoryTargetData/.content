@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6u_Og8o-9EWiQ3n-ZQkXgA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="newtab" CVScreenId="4b02c959-4196-420c-8651-3d4a3060e2dc" CvElementArea="83, 45, 1644, 34" CvType="InputBox" DesignTimeRectangle="133, 48, 1566, 28" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='Nova guia — Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Barra de aplicativos' role='tool bar' /&gt;&lt;ctrl name='Barra de pesquisa e endereços' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Nova guia — Microsoft Edge' role='pane' /&gt;&lt;ctrl name='Barra de aplicativos' role='tool bar' /&gt;&lt;ctrl name='Barra de pesquisa e endereços' role='editable text' automationid='' /&gt;" Guid="4f901f3c-41ae-4db0-9e7a-9a5d18375261" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Nova guia e mais 8 páginas - Trabalho — Microsoft​ Edge' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e9d613ce02bf964f4ee312045cd3edd1.png" xmlns="">0Nwgui80gj0SIlM9aMbQnZQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

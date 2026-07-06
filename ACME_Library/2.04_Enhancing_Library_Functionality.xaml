@@ -1,0 +1,309 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="S2_04_Enhancing_Library_Functionality" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1244,2031" sap2010:WorkflowViewState.IdRef="_2_04_Enhancing_Library_Functionality_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:a="clr-namespace:ACME_Library;assembly=ACME Library" xmlns:ai="clr-namespace:ACME_Library.Invoices;assembly=ACME Library" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:aw="clr-namespace:ACME_Library.WorkItems;assembly=ACME Library" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>ACME_Library</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>ACME_Library.WorkItems</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>ACME Library</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="2.4 Enhancing Library Functionality&#xA;&#xA;Create two new components for the Library which will:&#xA;&#xA;Download all invoices – and save the to a sample xlsx file called “All Invoices.xlsx”&#xA;Download invoices of a certain vendor tax ID and save them to a sample xlsx file called “All invoices for” +  “.xlsx”. The vendor tax ID must be given via user input.&#xA;&#xA;Create a workflow that lets the user choose between downloading all work items, downloading all invoices, or downloading only the invoices that belong to a certain tax ID inputted by the user" DisplayName="Enhancing_Library_Functionality" sap:VirtualizedContainerService.HintSize="1254,1966" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="strVendorTaxID" />
+      <Variable x:TypeArguments="x:String" Name="strUsername" />
+      <Variable x:TypeArguments="ss:SecureString" Name="scrPassword" />
+      <Variable x:TypeArguments="x:String" Name="strOption" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="ACME_Credential" CacheStrategy="None" DisplayName="Get Credential - Pega as credenciais do ACME" FolderPath="larissa.graeff@meta.com.br's workspace" sap:VirtualizedContainerService.HintSize="1192,143" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[scrPassword]" Username="[strUsername]" />
+    <a:Login DisplayName="Login - Usa a atividade Login da ACME Library" sap:VirtualizedContainerService.HintSize="1192,141" sap2010:WorkflowViewState.IdRef="Login_1" scrPassword="[scrPassword]" strUsername="[strUsername]" />
+    <Flowchart DisplayName="Flowchart - Enchancing_Library_Functionality" sap:VirtualizedContainerService.HintSize="1192,1294" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+      <Flowchart.Variables>
+        <Variable x:TypeArguments="x:String" Name="strButton" />
+      </Flowchart.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <av:Point x:Key="ShapeLocation">550,22.5</av:Point>
+          <av:Size x:Key="ShapeSize">60,75</av:Size>
+          <av:PointCollection x:Key="ConnectorLocation">580,97.5 580,127.5</av:PointCollection>
+          <x:Double x:Key="Width">1158.3708727622648</x:Double>
+          <x:Double x:Key="Height">1256.959527561983</x:Double>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Flowchart.StartNode>
+        <x:Reference>__ReferenceID2</x:Reference>
+      </Flowchart.StartNode>
+      <FlowStep x:Name="__ReferenceID0">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">760,513.5</av:Point>
+            <av:Size x:Key="ShapeSize">200,94</av:Size>
+            <av:PointCollection x:Key="ConnectorLocation">860,607.5 860,657.5</av:PointCollection>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" sap2010:Annotation.AnnotationText="Se a opção for All Invcoies by TaxID, pega o TaxID do Vendor" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="200,94" sap2010:WorkflowViewState.IdRef="InputDialog_3" IsPassword="False" Label="Escreva o 'VendorTaxID desejado" Title="Vendor TaxID">
+          <ui:InputDialog.Result>
+            <OutArgument x:TypeArguments="x:String">[strVendorTaxID]</OutArgument>
+          </ui:InputDialog.Result>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </ui:InputDialog>
+        <FlowStep.Next>
+          <FlowStep x:Name="__ReferenceID8">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <av:Point x:Key="ShapeLocation">760,657.5</av:Point>
+                <av:Size x:Key="ShapeSize">200,139</av:Size>
+                <av:PointCollection x:Key="ConnectorLocation">860,796.5 860,828.5 680,828.5</av:PointCollection>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ai:Download_All_Invoices_of_VendorTaxID sap2010:Annotation.AnnotationText="Utiliza a atividade de Download All Invoices by TaxID e coloca o TaxID que o usuário inputou e coloca como parâmetro." sap:VirtualizedContainerService.HintSize="200,139" sap2010:WorkflowViewState.IdRef="Download_All_Invoices_of_VendorTaxID_1" strVendorTaxID="[strVendorTaxID]">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ai:Download_All_Invoices_of_VendorTaxID>
+            <FlowStep.Next>
+              <FlowStep x:Name="__ReferenceID1">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">480,781.5</av:Point>
+                    <av:Size x:Key="ShapeSize">200,94</av:Size>
+                    <av:PointCollection x:Key="ConnectorLocation">580,875.5 580,926.5</av:PointCollection>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:MessageBox Caption="{x:Null}" sap2010:Annotation.AnnotationText="Pergunta ao usuário se deseja baixar mais alguma coisa" AutoCloseAfter="00:00:00" Buttons="YesNo" ChosenButton="[strButton]" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="200,94" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Deseja baixar mais alguma coisa?&quot;]">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:MessageBox>
+                <FlowStep.Next>
+                  <FlowDecision x:Name="__ReferenceID5" Condition="[strButton.Equals(&quot;Yes&quot;)]" DisplayName="Sim ou Não" sap:VirtualizedContainerService.HintSize="70,87" sap2010:WorkflowViewState.IdRef="FlowDecision_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <av:Point x:Key="ShapeLocation">545,926.5</av:Point>
+                        <av:Size x:Key="ShapeSize">70,87</av:Size>
+                        <av:PointCollection x:Key="TrueConnector">545,970 450,970 450,197 480,197</av:PointCollection>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <FlowDecision.True>
+                      <FlowStep x:Name="__ReferenceID2">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <av:Point x:Key="ShapeLocation">480,127.5</av:Point>
+                            <av:Size x:Key="ShapeSize">200,139</av:Size>
+                            <av:PointCollection x:Key="ConnectorLocation">580,266.5 580,336.5</av:PointCollection>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:InputDialog OptionsString="{x:Null}" sap2010:Annotation.AnnotationText="Pede ao usuário para selecionar uma das três opções: All Work Items, All Invoices, All Invoices by Vendor TaxID." DisplayName="Input Dialog - UserInput" sap:VirtualizedContainerService.HintSize="200,139" sap2010:WorkflowViewState.IdRef="InputDialog_4" IsPassword="False" Label="Escolha sua opção de download selecionando uma das opções abaixo:" Options="[{&quot;All Work Items&quot;, &quot;All Invoices&quot;, &quot;All Invoices by TaxID&quot;}]" Title="Opções de Download">
+                          <ui:InputDialog.Result>
+                            <OutArgument x:TypeArguments="x:String">[strOption]</OutArgument>
+                          </ui:InputDialog.Result>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:InputDialog>
+                        <FlowStep.Next>
+                          <FlowSwitch x:TypeArguments="x:String" x:Name="__ReferenceID3" DisplayName="Verifica Opção Escolhida" Expression="[strOption]" sap:VirtualizedContainerService.HintSize="135,87" sap2010:WorkflowViewState.IdRef="FlowSwitch`1_2">
+                            <FlowSwitch.Default>
+                              <FlowStep x:Name="__ReferenceID4">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <av:Point x:Key="ShapeLocation">80,331.5</av:Point>
+                                    <av:Size x:Key="ShapeSize">200,94</av:Size>
+                                    <av:PointCollection x:Key="ConnectorLocation">180,331.5 180,197 480,197</av:PointCollection>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:LogMessage sap2010:Annotation.AnnotationText="Caso opção vazia ou outra não mapeada." DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="200,94" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="[UiPath.Core.Activities.LogLevel.Error]" Message="[&quot;A opção não pode estar vazia! Tente novamente.&quot;]">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                </ui:LogMessage>
+                                <FlowStep.Next>
+                                  <x:Reference>__ReferenceID2</x:Reference>
+                                </FlowStep.Next>
+                              </FlowStep>
+                            </FlowSwitch.Default>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <av:Point x:Key="ShapeLocation">512.5,336.5</av:Point>
+                                <av:Size x:Key="ShapeSize">135,87</av:Size>
+                                <av:PointCollection x:Key="Default">512.5,380 482.5,380 482.5,378.5 280,378.5</av:PointCollection>
+                                <av:PointCollection x:Key="All Invoices by TaxIDConnector">613.75,423.5 613.75,453.5 860,453.5 860,513.5</av:PointCollection>
+                                <av:PointCollection x:Key="All Work ItemsConnector">546.25,423.5 546.25,453.5 290,453.5 290,549.5</av:PointCollection>
+                                <av:PointCollection x:Key="All InvoicesConnector">580,423.5 580,547.5</av:PointCollection>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <x:Reference>__ReferenceID0<x:Key>All Invoices by TaxID</x:Key></x:Reference>
+                            <FlowStep x:Key="All Work Items" x:Name="__ReferenceID6">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <av:Point x:Key="ShapeLocation">190,549.5</av:Point>
+                                  <av:Size x:Key="ShapeSize">200,97</av:Size>
+                                  <av:PointCollection x:Key="ConnectorLocation">290,646.5 290,828.5 480,828.5</av:PointCollection>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <aw:Download_All_Work_Items sap2010:Annotation.AnnotationText="Se a opção for All Work Items, utiliza a atividade de download all work items da library" sap:VirtualizedContainerService.HintSize="200,97" sap2010:WorkflowViewState.IdRef="Download_All_Work_Items_2">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </aw:Download_All_Work_Items>
+                              <FlowStep.Next>
+                                <x:Reference>__ReferenceID1</x:Reference>
+                              </FlowStep.Next>
+                            </FlowStep>
+                            <FlowStep x:Key="All Invoices" x:Name="__ReferenceID7">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <av:Point x:Key="ShapeLocation">480,547.5</av:Point>
+                                  <av:Size x:Key="ShapeSize">200,82</av:Size>
+                                  <av:PointCollection x:Key="ConnectorLocation">580,629.5 580,781.5</av:PointCollection>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ai:Download_All_Invoices sap2010:Annotation.AnnotationText="Se a opção for All Invoices, usa a atividade de download all invoices" sap:VirtualizedContainerService.HintSize="200,82" sap2010:WorkflowViewState.IdRef="Download_All_Invoices_1">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ai:Download_All_Invoices>
+                              <FlowStep.Next>
+                                <x:Reference>__ReferenceID1</x:Reference>
+                              </FlowStep.Next>
+                            </FlowStep>
+                          </FlowSwitch>
+                        </FlowStep.Next>
+                      </FlowStep>
+                    </FlowDecision.True>
+                  </FlowDecision>
+                </FlowStep.Next>
+              </FlowStep>
+            </FlowStep.Next>
+          </FlowStep>
+        </FlowStep.Next>
+      </FlowStep>
+      <x:Reference>__ReferenceID2</x:Reference>
+      <x:Reference>__ReferenceID3</x:Reference>
+      <x:Reference>__ReferenceID4</x:Reference>
+      <x:Reference>__ReferenceID1</x:Reference>
+      <x:Reference>__ReferenceID5</x:Reference>
+      <x:Reference>__ReferenceID6</x:Reference>
+      <x:Reference>__ReferenceID7</x:Reference>
+      <x:Reference>__ReferenceID8</x:Reference>
+    </Flowchart>
+    <a:Logout sap:VirtualizedContainerService.HintSize="1192,25" sap2010:WorkflowViewState.IdRef="Logout_1" />
+  </Sequence>
+</Activity>

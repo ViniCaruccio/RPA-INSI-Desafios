@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3OkrNT6780iVDTUyX5p4Jg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="21a961ac-d225-46fa-a479-83acb1a46937" CvElementArea="323, 47, 21, 21" CvType="Icon" DesignTimeRectangle="321, 45, 25, 25" DesignTimeScaleFactor="1" ElementType="Icon" Guid="82a535cd-ab5a-4217-badd-71ab1bca68f9" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABkAAAAZCAYAAADE6YVjAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFeSURBVEhL7ZOtTgNBFIX3OWpqMRXUVDTBVRBwCNAk9Q34EjQETUKQCILDNDVIMMiSoGn6AFseYMg3mxMm85dZSF3Fyc6euXPOnXvvVJ1u32walU9sAluTVig2GQwPzWj/xBwdj81Oby/Yz6HqdHdNCRYfn+bx6dmirtfBfg5FJoPhgTXR/+vbu+X8uBSSJmSM8PXNrV3z1d7p+MwawfGdzV+cs9FyhSR1bw72zeT8wor6MXDTyyvbK2JjMVkTsqPJPp9qOEZfy1XAC1ETMmx68MtxI7i6/rb74jHmJnf3D4FO1gQgJDGEMNBN3ASIafoVaghZE/ewK+wacsM/mWBAX9weIEbd4VmLJ0aT5utkTcg01niJxrjWjdcIc5jR5D8WI56mtx5hgAnZUQbWbolUTvaI0ZtKIWkCVBpNl3hEeRt+XApZExe6FaXJ1T+GYhMyV39SQ5FCscl/sDVphR8jVvZziPpKVwAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title=' Sem título - Bloco de notas' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ebd8a7e9f80ebcd6c3fe0e37ae08fbc1.png" xmlns="">0khurzaQeF0WGwW-9aopH3A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Nova guia",
+  "Type": "App",
+  "Id": "v3dPa-SlQUafxBMM8nGUWg",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/v3dPa-SlQUafxBMM8nGUWg",
+  "Created": "2026-01-30T18:11:08.0032718Z",
+  "Updated": "2026-01-30T18:11:08.0032718Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

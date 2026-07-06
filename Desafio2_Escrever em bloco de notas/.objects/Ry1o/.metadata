@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Sem título - Bloco de notas",
+  "Type": "App",
+  "Id": "Ry1oIVwavU-ZzlcoeCMfWA",
+  "Reference": "L3p605r2DECxYRkjE9HVtA/Ry1oIVwavU-ZzlcoeCMfWA",
+  "Created": "2026-01-30T18:55:18.8074685Z",
+  "Updated": "2026-01-30T18:55:18.8074685Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

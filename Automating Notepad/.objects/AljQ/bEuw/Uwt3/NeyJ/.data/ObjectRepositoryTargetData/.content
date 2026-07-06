@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LGLBv_eyoUKdrXEHqsuXWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b99a0b68-8a6e-4e59-9905-29604b8bac84" CvTextArea="18, 51, 51, 17" CvTextArgument="Arquivo" CvType="Text" DesignTimeRectangle="18, 51, 51, 17" DesignTimeScaleFactor="1" ElementType="Text" Guid="76fb9555-da99-4121-9acd-edee5ac9a6f9" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title=' Sem título - Bloco de notas' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="be763e161de75326a84e6534895d11cb.png" xmlns="">0PxbftXnmvEWA1pogDfd5KQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

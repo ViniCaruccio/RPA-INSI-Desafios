@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="90gZ8QVdhEyOroDt4tbQ9A" Reference="_-ck3D6cC0Cre5OJcf37Cg/gMaEN1Y5UEmFQJ2rWay_OA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="fakepersongenerator.com/Index/generate" CVScreenId="4603563a-e863-42a5-a605-2b55454a53f5" DesignTimeRectangle="500, 531, 114, 16" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;webctrl tag='B' /&gt;" Guid="55b03d80-7537-480d-b85b-fc8bb81e4d49" ImageBase64="" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Random Person/Name Generator | User Identity, Account and Profile Generator' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2f4fb333017c9749c4ba591f478a29d5.png" xmlns="">0DeKmupPhNEumOJWKuM8Ysw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

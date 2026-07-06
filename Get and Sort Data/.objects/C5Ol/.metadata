@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Firefox Nova aba",
+  "Type": "App",
+  "Id": "C5OlDaxUJkiu5P_TBYH6XA",
+  "Reference": "_-ck3D6cC0Cre5OJcf37Cg/C5OlDaxUJkiu5P_TBYH6XA",
+  "Created": "2026-02-13T18:06:52.554719Z",
+  "Updated": "2026-02-13T18:06:52.554719Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

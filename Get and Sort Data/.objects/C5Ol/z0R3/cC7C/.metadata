@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Firefox Nova aba",
+  "Type": "Screen",
+  "Id": "cC7CbvgrdEmxf7-OGppxzg",
+  "Reference": "_-ck3D6cC0Cre5OJcf37Cg/cC7CbvgrdEmxf7-OGppxzg",
+  "ParentRef": "_-ck3D6cC0Cre5OJcf37Cg/z0R3m10p0EavqIZuYmZiRw",
+  "Created": "2026-02-13T18:06:52.5852364Z",
+  "Updated": "2026-02-13T18:06:52.5852364Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

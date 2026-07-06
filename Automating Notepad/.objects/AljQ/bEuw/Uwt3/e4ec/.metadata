@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RichEditD2DPT",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "e4eczwlA0ke-efZ_rNFNMw",
+  "Reference": "hObw9Jt5bEOUe5yl2uFN5Q/e4eczwlA0ke-efZ_rNFNMw",
+  "ParentRef": "hObw9Jt5bEOUe5yl2uFN5Q/Uwt3t1mH3U-r6fCdUjTfBg",
+  "Created": "2026-02-18T13:32:03.0769559Z",
+  "Updated": "2026-02-18T13:32:03.0769559Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

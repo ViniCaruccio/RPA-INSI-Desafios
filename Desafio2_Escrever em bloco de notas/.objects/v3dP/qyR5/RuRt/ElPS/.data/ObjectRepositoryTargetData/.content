@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rTAZj_eaw0Wg4_OUXMnEtw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com/search" CVScreenId="6696ca80-b2b0-434a-b09a-62fd6abd4dda" CvTextArea="296, 155, 43, 10" CvTextArgument="COMPRAS" CvType="Text" DesignTimeRectangle="291, 149, 54, 24" DesignTimeScaleFactor="0.800000011920929" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='b-scopeListItem-shop' tag='A' type='' class='' aaname='Compras' check:innerText='COMPRAS' /&gt;" Guid="45d8bed3-7adb-43c8-b12d-23da8bf2523c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='memoria ram - Pesquisar' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fa3b1bfd1803af8d22e639a0d2d74def.png" xmlns="">0OS3LKTO5p0aZUkajTtMUug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

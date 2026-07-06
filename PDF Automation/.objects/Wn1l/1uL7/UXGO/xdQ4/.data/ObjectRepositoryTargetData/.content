@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ed6TRLIYoka76DLp5PuNvA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="9d561fea-e18c-4428-955e-e8dd62a5a3d8" CvElementArea="1106, 231, 123, 22" CvType="InputBox" DesignTimeRectangle="1106, 231, 123, 22" DesignTimeScaleFactor="1" ElementType="InputBox" Guid="b367d9d5-61e7-4ba8-ad36-b04192e49868" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='acrobat.exe' cls='AcrobatSDIWindow' title='3.2 Perfect Match.pdf - Adobe Acrobat Reader (64-bit)' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9d561fea-e18c-4428-955e-e8dd62a5a3d8" CvTextArea="1055, 234, 37, 14" CvTextArgument="DATE" CvType="Text" DesignTimeRectangle="1055, 234, 37, 14" ElementType="Text" Guid="119a2bc7-2402-4fae-9feb-134e8f9eb8e4" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f7d0a530746920d4e57c9fdb8bac2196.png" xmlns="">0ugWdbfiJ6kOHo4U60np1AA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
